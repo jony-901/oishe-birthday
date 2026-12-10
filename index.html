@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Oishe 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <button type="button" id="music-toggle" class="music-toggle" aria-pressed="false" title="Play / Pause Happy Birthday song">
+    <span class="music-icon" aria-hidden="true">🎵</span>
+    <span class="music-label">Play Song</span>
+  </button>
+
+  <main class="stage">
+    <!-- PAGE 1: HOME -->
+    <section id="page-home" class="page active" aria-label="Surprise Intro">
+      <div class="scrapbook-card home-card">
+        <div class="sticker sticker-kiss" aria-hidden="true">💋</div>
+        <div class="sticker sticker-flower-tr" aria-hidden="true">🌸</div>
+        <div class="sticker sticker-bow-bl" aria-hidden="true">🎀</div>
+
+        <div class="camera-frame">
+          <div class="camera-top">
+            <span class="camera-dot"></span>
+            <span class="camera-lens-label">DIGICAM • RED</span>
+            <span class="camera-flash">⚡</span>
+          </div>
+          <div class="camera-screen" id="home-photo-slot">
+            <div class="photo-placeholder">
+              <span class="ph-icon">📸</span>
+              <span class="ph-text">Your Photo Here</span>
+            </div>
+          </div>
+          <div class="camera-caption" id="home-badge">Favorite Person</div>
+        </div>
+
+        <p class="romantic-quote" id="home-quote">
+          You are my sun, my moon, and all of my stars.
+        </p>
+
+        <h1 class="question-title" id="home-question">DO YOU WANT A SURPRISE??</h1>
+
+        <div class="choice-row">
+          <button type="button" class="btn-pill btn-yes" id="btn-yes">YES !!</button>
+          <button type="button" class="btn-pill btn-no" id="btn-no">NO!!</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: NO PAGE -->
+    <section id="page-no" class="page" aria-label="Try Again">
+      <div class="scrapbook-card no-card">
+        <div class="hearts-row" aria-hidden="true">
+          <span>🩷</span><span>💗</span>
+        </div>
+
+        <div class="grumpy-cat" aria-hidden="true">
+          <svg viewBox="0 0 180 160" width="165" height="145">
+            <!-- Ears -->
+            <polygon points="35,62 24,18 68,42" fill="#f6efe9" stroke="#d48aa6" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="145,62 156,18 112,42" fill="#f6efe9" stroke="#d48aa6" stroke-width="4" stroke-linejoin="round"/>
+            <polygon points="38,54 31,27 60,43" fill="#ffb6cf"/>
+            <polygon points="142,54 149,27 120,43" fill="#ffb6cf"/>
+            <!-- Bows on ears -->
+            <circle cx="42" cy="36" r="7" fill="#ff5e97"/>
+            <circle cx="138" cy="36" r="7" fill="#ff5e97"/>
+            <!-- Head -->
+            <ellipse cx="90" cy="92" rx="62" ry="52" fill="#fffaf7" stroke="#d48aa6" stroke-width="4"/>
+            <!-- Angry eyebrows -->
+            <line x1="52" y1="74" x2="76" y2="83" stroke="#5c3b47" stroke-width="5" stroke-linecap="round"/>
+            <line x1="128" y1="74" x2="104" y2="83" stroke="#5c3b47" stroke-width="5" stroke-linecap="round"/>
+            <!-- Eyes -->
+            <circle cx="66" cy="89" r="6" fill="#3a232b"/>
+            <circle cx="114" cy="89" r="6" fill="#3a232b"/>
+            <!-- Blush -->
+            <ellipse cx="48" cy="100" rx="9" ry="5" fill="#ffb3cb" opacity="0.75"/>
+            <ellipse cx="132" cy="100" rx="9" ry="5" fill="#ffb3cb" opacity="0.75"/>
+            <!-- Nose & grumpy mouth -->
+            <polygon points="90,96 85,102 95,102" fill="#ff6b9d"/>
+            <path d="M78,112 Q90,103 102,112" fill="none" stroke="#5c3b47" stroke-width="4" stroke-linecap="round"/>
+            <!-- Whiskers -->
+            <line x1="22" y1="92" x2="44" y2="95" stroke="#d48aa6" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="22" y1="104" x2="44" y2="103" stroke="#d48aa6" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="158" y1="92" x2="136" y2="95" stroke="#d48aa6" stroke-width="2.5" stroke-linecap="round"/>
+            <line x1="158" y1="104" x2="136" y2="103" stroke="#d48aa6" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+
+        <h2 class="no-title" id="no-message">NOOOO!!! TRY AGAIN</h2>
+        <button type="button" class="btn-pill btn-back" id="btn-no-back">&lt;&lt; BACKK</button>
+      </div>
+    </section>
+
+    <!-- PAGE 3: PASSWORD LOCK -->
+    <section id="page-lock" class="page" aria-label="Enter Password">
+      <div class="scrapbook-card lock-card">
+        <div class="lace-heart-frame">
+          <div class="heart-photo-slot" id="lock-photo-slot">
+            <div class="photo-placeholder heart-ph">
+              <span class="ph-icon">💑</span>
+              <span class="ph-text">Couple Photo</span>
+            </div>
+          </div>
+          <div class="teddy-pair" aria-hidden="true">🧸🤍🧸</div>
+        </div>
+
+        <div class="keypad-panel">
+          <h2 class="lock-title" id="lock-title">ENTER PASSWORD</h2>
+          <div class="pin-dots" id="pin-dots" aria-live="polite">
+            <span class="pin-dot"></span>
+            <span class="pin-dot"></span>
+            <span class="pin-dot"></span>
+            <span class="pin-dot"></span>
+          </div>
+          <p class="pin-error" id="pin-error" role="status"></p>
+
+          <div class="keypad-grid" id="keypad-grid">
+            <button type="button" class="key-btn" data-key="1">1</button>
+            <button type="button" class="key-btn" data-key="2">2</button>
+            <button type="button" class="key-btn" data-key="3">3</button>
+            <button type="button" class="key-btn" data-key="4">4</button>
+            <button type="button" class="key-btn" data-key="5">5</button>
+            <button type="button" class="key-btn" data-key="6">6</button>
+            <button type="button" class="key-btn" data-key="7">7</button>
+            <button type="button" class="key-btn" data-key="8">8</button>
+            <button type="button" class="key-btn" data-key="9">9</button>
+            <button type="button" class="key-btn key-action" data-action="clear">CLR</button>
+            <button type="button" class="key-btn" data-key="0">0</button>
+            <button type="button" class="key-btn key-action" data-action="back">⌫</button>
+          </div>
+
+          <p class="pin-hint" id="pin-hint">Demo PIN: 1506</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3.5: CAKE CUTTING -->
+    <section id="page-cake" class="page" aria-label="Cut the Birthday Cake">
+      <div class="scrapbook-card cake-card">
+        <div class="sticker sticker-kiss" aria-hidden="true">🎉</div>
+        <div class="sticker sticker-flower-tr" aria-hidden="true">🍓</div>
+
+        <h2 class="cake-title" id="cake-title">Make a Wish &amp; Cut the Cake, Oishe! 🎂</h2>
+        <p class="cake-subtitle" id="cake-subtitle">Tap the cake or click the button below ✨</p>
+
+        <div class="cake-stage" id="cake-stage" role="button" tabindex="0" aria-label="Birthday cake">
+          <div class="knife-icon" id="cake-knife" aria-hidden="true">🔪</div>
+          <svg class="birthday-cake-svg" viewBox="0 0 260 220" width="250" height="210" aria-hidden="true">
+            <!-- Plate -->
+            <ellipse cx="130" cy="196" rx="108" ry="16" fill="#ffe4e8" stroke="#ea8c98" stroke-width="3"/>
+            <!-- Candles -->
+            <g class="candles" id="cake-candles">
+              <rect x="86" y="34" width="10" height="32" rx="4" fill="#ff9aa7"/>
+              <rect x="125" y="28" width="10" height="38" rx="4" fill="#ffd166"/>
+              <rect x="164" y="34" width="10" height="32" rx="4" fill="#ff9aa7"/>
+              <!-- Flames -->
+              <path class="flame" d="M91 16 C96 24, 96 31, 91 33 C86 31, 86 24, 91 16 Z" fill="#ff9f1c"/>
+              <path class="flame" d="M130 10 C135 18, 135 25, 130 27 C125 25, 125 18, 130 10 Z" fill="#ff9f1c"/>
+              <path class="flame" d="M169 16 C174 24, 174 31, 169 33 C164 31, 164 24, 169 16 Z" fill="#ff9f1c"/>
+            </g>
+            <!-- Top Tier -->
+            <rect x="64" y="64" width="132" height="48" rx="14" fill="#fff0f2" stroke="#ea8c98" stroke-width="3"/>
+            <path d="M64 78 Q80 92 96 78 Q112 92 128 78 Q144 92 160 78 Q176 92 196 78 L196 64 Q196 64 130 64 L64 64 Z" fill="#ff6b7c"/>
+            <!-- Bottom Tier -->
+            <rect x="40" y="112" width="180" height="74" rx="18" fill="#ffd6dc" stroke="#ea8c98" stroke-width="3"/>
+            <path d="M40 130 Q62 146 84 130 Q106 146 128 130 Q150 146 172 130 Q194 146 220 130 L220 112 L40 112 Z" fill="#fffafb"/>
+            <!-- Berries / Sprinkles -->
+            <circle cx="84" cy="160" r="6" fill="#e62e45"/>
+            <circle cx="130" cy="164" r="6" fill="#e62e45"/>
+            <circle cx="176" cy="160" r="6" fill="#e62e45"/>
+            <circle cx="106" cy="96" r="4" fill="#e62e45"/>
+            <circle cx="154" cy="96" r="4" fill="#e62e45"/>
+            <!-- Cut slice line (hidden until cut) -->
+            <line class="slice-line" x1="130" y1="64" x2="148" y2="186" stroke="#b31227" stroke-width="3.5" stroke-dasharray="6 4"/>
+          </svg>
+        </div>
+
+        <p class="cake-wish-msg" id="cake-wish-msg" hidden>Yay!! Happy Birthday, Oishe! 🎉💖</p>
+
+        <div class="choice-row">
+          <button type="button" class="btn-pill btn-yes" id="btn-cut-cake">🎂 Cut the Cake!</button>
+          <button type="button" class="btn-pill btn-next" id="btn-cake-next" hidden>Open Your Surprise &gt;&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: SCRAPBOOK 1 -->
+    <section id="page-scrapbook-1" class="page" aria-label="Birthday Scrapbook">
+      <div class="scrapbook-card collage-card">
+        <div class="collage-decor-top">
+          <span aria-hidden="true">🌹</span>
+          <span class="cutout-heading" id="sb1-heading">HAPPY BiRthdaY</span>
+          <span aria-hidden="true">🍓</span>
+        </div>
+
+        <div class="mini-dialogue">
+          <span id="quote-mine">All mine?</span>
+          <span class="pill-reply" id="quote-yours">All yours.</span>
+        </div>
+
+        <div class="polaroid-grid" id="sb1-polaroids"></div>
+
+        <div class="quote-notes">
+          <p class="note-card" id="sb1-note-1"></p>
+          <p class="note-card alt" id="sb1-note-2"></p>
+        </div>
+
+        <div class="page-nav">
+          <button type="button" class="btn-link" id="btn-sb1-back">&lt;&lt; Lock</button>
+          <button type="button" class="btn-pill btn-next" id="btn-sb1-next">Next &gt;&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 5: SCRAPBOOK 2 -->
+    <section id="page-scrapbook-2" class="page" aria-label="Memories Collage">
+      <div class="scrapbook-card collage-card">
+        <div class="banner-ribbon">
+          <span aria-hidden="true">🎀</span>
+          <h2 id="sb2-banner">BIRTHDAY</h2>
+          <span aria-hidden="true">🌸</span>
+        </div>
+        <p class="sb2-subtitle" id="sb2-subtitle"></p>
+
+        <div class="polaroid-grid five-up" id="sb2-polaroids"></div>
+
+        <button type="button" class="letter-trigger" id="btn-open-letter">
+          <span class="envelope-icon">💌</span>
+          <span id="letter-btn-text">Open Your Birthday Note</span>
+        </button>
+
+        <div class="page-nav">
+          <button type="button" class="btn-link" id="btn-sb2-back">&lt;&lt; Back</button>
+          <button type="button" class="btn-pill btn-next" id="btn-replay">Replay ✨</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- LOVE LETTER MODAL -->
+  <div id="letter-modal" class="modal-backdrop" hidden>
+    <div class="modal-paper" role="dialog" aria-modal="true" aria-labelledby="modal-letter-title">
+      <button type="button" class="modal-close" id="btn-close-letter" aria-label="Close note">✕</button>
+      <h3 id="modal-letter-title">A Little Note For You 💌</h3>
+      <p id="modal-letter-body"></p>
+      <div class="modal-footer-kiss">💋 🩷 🎀</div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
