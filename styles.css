@@ -824,6 +824,16 @@ body {
   letter-spacing: 6px;
 }
 
+.watermark {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: rgba(125, 25, 39, 0.55);
+  user-select: none;
+}
+
 @media (max-width: 640px) {
   .lock-card {
     grid-template-columns: 1fr;
